@@ -1,0 +1,13 @@
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 2rem;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-family: var(--font-code);
+  font-size: 0.8rem;
+  position: relative;
+  z-index: 1;
+}
+
+footer span { color: var(--accent); }

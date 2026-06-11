@@ -1,0 +1,81 @@
+/* ===== HOME SECTION ===== */
+#home {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-top: var(--nav-h);
+}
+
+.home-inner {
+  position: relative;
+  z-index: 1;
+}
+
+.profile-placeholder {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  background: var(--bg3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  margin: 0 auto 1.5rem;
+  box-shadow: 0 0 30px rgba(11, 231, 121, 0.25);
+}
+
+/* If you add a real photo, use this class on <img> */
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  object-fit: cover;
+  margin: 0 auto 1.5rem;
+  display: block;
+  box-shadow: 0 0 30px rgba(11, 231, 121, 0.25);
+}
+
+.greeting {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.greeting .name {
+  color: var(--accent);
+  font-family: var(--font-code);
+}
+
+.btn-resume {
+  display: inline-block;
+  padding: 0.75rem 2rem;
+  border: 2px solid var(--accent);
+  color: var(--accent);
+  text-decoration: none;
+  font-family: var(--font-code);
+  font-size: 0.9rem;
+  border-radius: 4px;
+  transition: background var(--transition), color var(--transition);
+  margin-bottom: 2rem;
+}
+
+.btn-resume:hover {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.scroll-down {
+  font-size: 2rem;
+  color: var(--text-muted);
+  cursor: pointer;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(8px); }
+}

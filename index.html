@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gowtham M - Java Full Stack Developer</title>
+  <meta name="description" content="Gowtham M - Java Full Stack Developer with hands-on experience in Java, React.js, JavaScript, HTML, CSS, and MySQL." />
+  <meta name="keywords" content="Gowtham M, Java Full Stack Developer, React.js, JavaScript, MySQL, Portfolio" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Devicons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css">
+
+  <!-- CSS Files -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/home.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/skills.css">
+  <link rel="stylesheet" href="css/experience.css">
+  <link rel="stylesheet" href="css/projects.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/footer.css">
+</head>
+<body>
+
+  <!-- PARTICLES BACKGROUND -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="navlinks">
+      <a href="#home">HOME</a>
+      <a href="#about">ABOUT</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#experience">EXPERIENCE</a>
+      <a href="#projects">PROJECTS</a>
+      <a href="#contact">CONTACT</a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMobileNav()">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE NAV -->
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="#home"       onclick="closeMobileNav()">HOME</a>
+    <a href="#about"      onclick="closeMobileNav()">ABOUT</a>
+    <a href="#skills"     onclick="closeMobileNav()">SKILLS</a>
+    <a href="#experience" onclick="closeMobileNav()">EXPERIENCE</a>
+    <a href="#projects"   onclick="closeMobileNav()">PROJECTS</a>
+    <a href="#contact"    onclick="closeMobileNav()">CONTACT</a>
+  </div>
+
+  <!-- HOME -->
+  <section id="home">
+    <div class="home-inner fade-in">
+      <div class="profile-placeholder">👨‍💻</div>
+      <h1 class="greeting">
+        Hi, I'm <span class="name">Gowtham M</span>. 👋
+      </h1>
+      <div class="typewriter-wrap">
+        <span id="typewriter"></span><span class="cursor">_</span>
+      </div>
+      <a class="btn-resume" href="#contact">Get In Touch</a>
+      <div class="scroll-down" onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})">⌄</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title"><span>About</span></h2>
+      <div class="about-content">
+        <div class="about-text fade-in">
+          <h2>Who am I?</h2>
+          <p>I'm Gowtham 😄</p>
+          <p>⚡ Java Full Stack Developer with hands-on experience in building responsive web applications using <b>Java, React.js, JavaScript, HTML, CSS, and MySQL</b>.</p>
+          <p>⚡ Strong understanding of <b>Object-Oriented Programming (OOP)</b>, <b>Data Structures and Algorithms (DSA)</b>, database management, and basic system design concepts.</p>
+          <p>⚡ I work with <b>Java, Servlets, React.js, JavaScript, HTML, CSS, MySQL</b> and version control using Git.</p>
+          <div class="typewriter-wrap" style="margin-bottom:1rem; font-size:0.95rem;">
+            ⚡ I love <span id="typewriter2"></span><span class="cursor">_</span>
+          </div>
+          <div class="location-tag">
+            <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor">
+              <path fill-rule="evenodd" d="M11.536 3.464a5 5 0 010 7.072L8 14.07l-3.536-3.535a5 5 0 117.072-7.072zm1.06 8.132a6.5 6.5 0 10-9.192 0l3.535 3.536a1.5 1.5 0 002.122 0l3.535-3.536zM8 9a2 2 0 100-4 2 2 0 000 4z"/>
+            </svg>
+            Virudhunagar, TamilNadu, India
+          </div>
+        </div>
+        <div class="lottie-box fade-in">
+          <div class="code-animation">
+            <div class="code-comment">// Hello, World!</div>
+            <div><span class="code-keyword">const</span> developer = {</div>
+            <div>&nbsp;&nbsp;name: <span class="code-string">"Gowtham M"</span>,</div>
+            <div>&nbsp;&nbsp;role: <span class="code-string">"Full Stack Dev"</span>,</div>
+            <div>&nbsp;&nbsp;stack: [<span class="code-string">"Java"</span>, <span class="code-string">"React"</span>, <span class="code-string">"MySQL"</span>],</div>
+            <div>&nbsp;&nbsp;location: <span class="code-string">"TamilNadu 🇮🇳"</span>,</div>
+            <div>&nbsp;&nbsp;<span class="code-fn">solve</span>: () =&gt; <span class="code-string">"problems 💡"</span></div>
+            <div>};</div>
+            <br>
+            <div class="code-comment">// Currently learning & building...</div>
+            <div><span class="code-fn">console</span>.log(<span class="code-string">"Open to opportunities!"</span>);</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title"><span>Skills</span></h2>
+      <div class="skills-grid fade-in" id="skills-grid"></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title"><span>Experience</span></h2>
+      <div class="fade-in" id="experience-list"></div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title"><span>Projects</span></h2>
+      <div class="projects-grid fade-in" id="projects-grid"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title"><span>Contact</span></h2>
+      <div class="contact-inner">
+        <div class="contact-form fade-in">
+          <input type="text"  id="c-name"  placeholder="Your Name" />
+          <input type="email" id="c-email" placeholder="Your Email" />
+          <textarea           id="c-msg"   placeholder="Your Message"></textarea>
+          <button class="btn-send" onclick="handleSend()">Send Message →</button>
+        </div>
+        <div class="social-links fade-in" id="social-links"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Designed &amp; Built by <span>Gowtham M</span> ✦ Inspired by Anuj Singh's template</p>
+  </footer>
+
+  <!-- TOP BUTTON -->
+  <button id="top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <!-- JS Files -->
+  <script src="data/skills.js"></script>
+  <script src="data/experience.js"></script>
+  <script src="data/projects.js"></script>
+  <script src="data/social.js"></script>
+  <script src="js/particles.js"></script>
+  <script src="js/typewriter.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/navbar.js"></script>
+  <script src="js/scroll.js"></script>
+  <script src="js/contact.js"></script>
+
+</body>
+</html>

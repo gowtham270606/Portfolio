@@ -1,0 +1,90 @@
+/* ===== EXPERIENCE SECTION ===== */
+#experience { background: var(--bg2); }
+
+.exp-card {
+  background: var(--bg3);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  padding: 1.8rem;
+  margin-bottom: 1.5rem;
+  transition: box-shadow var(--transition);
+}
+
+.exp-card:hover {
+  box-shadow: 0 4px 20px rgba(11, 231, 121, 0.1);
+}
+
+.exp-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.exp-company {
+  color: var(--accent);
+  font-family: var(--font-code);
+  font-size: 0.9rem;
+}
+
+.exp-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.exp-date {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+  font-family: var(--font-code);
+  background: var(--bg2);
+  padding: 0.3rem 0.7rem;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.exp-location {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.exp-info {
+  list-style: none;
+  margin: 1rem 0;
+}
+
+.exp-info li {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  padding: 0.3rem 0 0.3rem 1.2rem;
+  position: relative;
+}
+
+.exp-info li::before {
+  content: '▹';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+}
+
+.exp-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.stack-tag {
+  font-size: 0.75rem;
+  font-family: var(--font-code);
+  padding: 0.2rem 0.7rem;
+  border-radius: 20px;
+  background: rgba(11, 231, 121, 0.1);
+  border: 1px solid rgba(11, 231, 121, 0.3);
+  color: var(--accent3);
+}

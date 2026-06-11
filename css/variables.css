@@ -1,0 +1,18 @@
+/* ===== DESIGN TOKENS / CSS VARIABLES ===== */
+:root {
+  --bg:          #0d1117;
+  --bg2:         #161b22;
+  --bg3:         #21262d;
+  --accent:      #0be779;
+  --accent2:     #008a3e;
+  --accent3:     #a3ffce;
+  --text:        #e6edf3;
+  --text-muted:  #8b949e;
+  --border:      #30363d;
+  --card:        #161b22;
+  --nav-h:       63px;
+  --radius:      10px;
+  --transition:  0.2s ease;
+  --font-main:   'Inter', sans-serif;
+  --font-code:   'Fira Code', monospace;
+}
